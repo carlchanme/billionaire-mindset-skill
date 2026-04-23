@@ -1,0 +1,29 @@
+{
+  "name": "billionaire-mindset",
+  "version": "1.0.0",
+  "description": "Billionaire Mindset — a decision-routing system that channels the thinking of world-class business and wealth minds (currently Hormozi, Cardone, Godin, Vaynerchuk, Belfort, Brunson, Kennedy, Robbins, and Dominic Richard Thompson), with Thompson's money-as-a-game philosophy running as the always-on operating lens.",
+  "author": {
+    "name": "Carl King",
+    "email": "carlking1st@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "sales",
+    "marketing",
+    "pricing",
+    "strategy",
+    "solopreneur",
+    "wealth",
+    "assets",
+    "leverage",
+    "money",
+    "philosophy"
+  ],
+  "skills": [
+    {
+      "name": "billionaire-mindset",
+      "path": "skills/billionaire-mindset"
+    }
+  ]
+}

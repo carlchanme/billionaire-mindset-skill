@@ -1,0 +1,18 @@
+{
+  "name": "billionaire-mindset-skill",
+  "owner": {
+    "name": "Carl King",
+    "email": "carlking1st@gmail.com"
+  },
+  "description": "A single Claude skill that routes money and business-strategy questions through the frameworks of world-class business and wealth minds, with Dominic Richard Thompson's game-theoretic money philosophy running as the always-on operating lens underneath. Current roster: Hormozi, Cardone, Godin, Vaynerchuk, Belfort, Brunson, Kennedy, Robbins, Thompson — designed to grow over time.",
+  "plugins": [
+    {
+      "name": "billionaire-mindset",
+      "source": "./billionaire-mindset",
+      "version": "1.0.0",
+      "description": "Routes money and business-strategy questions through a panel of billionaire minds (currently Hormozi, Cardone, Godin, Vaynerchuk, Belfort, Brunson, Kennedy, Robbins, Thompson) and applies Thompson's money-as-a-game philosophy as the always-on lens for pricing, sales, marketing, funnels, content, strategy, assets, leverage, and wealth-building decisions. The roster expands over time.",
+      "category": "business-strategy",
+      "keywords": ["business", "sales", "marketing", "pricing", "wealth", "money", "assets", "leverage", "investing", "philosophy", "hormozi", "cardone", "godin", "belfort", "brunson", "kennedy", "robbins", "vaynerchuk", "thompson"]
+    }
+  ]
+}
